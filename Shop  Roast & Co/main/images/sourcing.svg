@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Coffee sourcing around the world</title>
+  <circle cx="50" cy="50" r="50" fill="#f4ece9"/>
+  <g fill="none" stroke="#8c6a5e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="50" r="22"/>
+    <path d="M33 37q7 1 9 8t-4 13q4 7 8 10"/>
+    <path d="M66 36q-8 4-10 10t7 8q5-2 8-7"/>
+    <path d="M52 72q3-6 9-4"/>
+  </g>
+</svg>

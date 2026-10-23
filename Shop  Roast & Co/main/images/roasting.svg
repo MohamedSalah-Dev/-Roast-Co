@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Coffee bean roasting flame</title>
+  <circle cx="50" cy="50" r="50" fill="#f4ece9"/>
+  <g transform="translate(9 6) scale(.82)" fill="none" stroke="#8c6a5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 20C43 26 37 35 36 46c-.5 5 .3 9 2 13-3-3-6-6-9-8-2-1-4 0-5 2-6 9-5 20 1 28 6 8 16 12 27 12 17 0 30-12 30-29 0-11-5-20-14-29 1 8-1 14-6 20-8-8-12-18-11-27 .2-3 1-5 3-8Z"/>
+    <path d="M42 68c7 0 12-5 13-12 7 5 11 10 10 16-1 7-6 11-13 11-6 0-11-3-12-8-.5-3 0-5 2-7Z"/>
+  </g>
+</svg>

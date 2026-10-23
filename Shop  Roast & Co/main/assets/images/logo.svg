@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Roast &amp; Co. coffee cup logo</title>
+  <circle cx="32" cy="32" r="32" fill="#8c6a5a"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+    <path d="M22 21h19v10.5c0 6.1-4.2 10.5-9.5 10.5S22 37.6 22 31.5V21Z"/>
+    <path d="M41 25h2.2a4.4 4.4 0 0 1 0 8.8h-3.4"/>
+    <path d="M19.5 46h25"/>
+    <path d="M25 17h13"/>
+  </g>
+</svg>

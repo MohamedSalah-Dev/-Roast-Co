@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roast &amp; Co. | Menu</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons Support -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Main Style Sheet  -->
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="../Nav-foot/style.css">
+
+    <style>
+        :root {
+            /* Dark Mode Variables (Default) */
+            --bg-primary: #181412;
+            --bg-secondary: #211b18;
+            --bg-banner: #7c5c4c;
+            --text-main: #ffffff;
+            --text-muted: #c8b9af;
+            --accent-btn: #836253;
+            --accent-btn-hover: #6d4f41;
+            --border-color: rgba(232, 211, 195, 0.12);
+            --card-hover-bg: #302722;
+
+            /* Outline Button Variables */
+            --btn-outline-border: rgba(255, 255, 255, 0.3);
+            --btn-outline-text: #ffffff;
+            --btn-outline-hover-bg: #f4ede4;
+            --btn-outline-hover-text: #2c1a11;
+
+            --transition-speed: 0.3s;
+        }
+
+        /* Light Mode Adaptive Overrides */
+        body.light-mode {
+            --bg-primary: #f8f4f0;
+            --bg-secondary: #fffdfa;
+            --text-main: #342820;
+            --text-muted: #796c63;
+            --border-color: rgba(69, 49, 37, 0.12);
+            --card-hover-bg: #f1e8e1;
+
+            --btn-outline-border: #836253;
+            --btn-outline-text: #836253;
+            --btn-outline-hover-bg: #f4ede4;
+            --btn-outline-hover-text: #836253;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+        }
+
+
+        header {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 1000;
+            background-color: transparent;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 130px;
+            border-bottom: 1px solid transparent;
+            transition: background-color var(--transition-speed) ease, border-color var(--transition-speed) ease;
+        }
+
+        header.scrolled {
+            background-color: var(--bg-secondary);
+            border-bottom-color: var(--border-color);
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+            backdrop-filter: blur(12px);
+        }
+
+        header.scrolled .logo-text h2,
+        header.scrolled .logo-text p,
+        header.scrolled nav a,
+        header.scrolled #darkModeBtn,
+        header.scrolled .menu-icon {
+            color: var(--text-main);
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        header .logo img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+
+        header .logo-text h2 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 2px;
+            color: #ffffff;
+            transition: color var(--transition-speed) ease;
+        }
+
+        header .logo-text p {
+            margin: 0;
+            font-size: 12px;
+            color: #ffffff;
+            transition: color var(--transition-speed) ease;
+        }
+
+        header .right-side {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color var(--transition-speed) ease;
+        }
+
+        header nav a:hover {
+            color: var(--accent-btn);
+        }
+
+        header #darkModeBtn {
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: var(--text-main);
+            transition: transform 0.2s ease, color var(--transition-speed) ease;
+        }
+
+        body:not(.light-mode) header #darkModeBtn {
+            background-color: #3b2e28;
+            border-color: #6c5143;
+            color: #f0c6a5;
+        }
+
+        body.light-mode header #darkModeBtn {
+            background-color: #efe5df;
+            border-color: #ddc9bd;
+            color: #684d40;
+        }
+
+        header #darkModeBtn:hover {
+            transform: scale(1.1);
+        }
+
+        header .btn-brown {
+            background-color: var(--accent-btn);
+            color: #ffffff !important;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background-color var(--transition-speed) ease;
+        }
+
+        header .btn-brown:hover {
+            background-color: var(--accent-btn-hover);
+        }
+
+        header .menu-icon {
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 1.4rem;
+            cursor: pointer;
+            display: none;
+        }
+
+
+        .menu-page-wrapper {
+            max-width: 100%;
+            margin: 0 auto;
+            min-height: 100vh;
+        }
+
+        .menu-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        .menu-hero-banner {
+            background-color: var(--bg-banner);
+            text-align: center;
+            padding: 190px 20px 100px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .menu-hero-banner .menu-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.8rem;
+            font-weight: 700;
+            margin: 0 0 20px 0;
+            color: #ffffff;
+        }
+
+        .menu-hero-banner .menu-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .category-block {
+            padding-top: 80px;
+            margin-bottom: 20px;
+        }
+
+        .category-header-line {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 16px;
+            margin-bottom: 35px;
+            transition: border-color var(--transition-speed) ease;
+        }
+
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3rem;
+            font-weight: 700;
+            margin: 0 0 6px 0;
+            color: var(--text-main);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .category-subtitle {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin: 0;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .vertical-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .vertical-menu-card {
+            background-color: var(--bg-secondary);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition-speed) ease,
+                background-color var(--transition-speed) ease,
+                box-shadow var(--transition-speed) ease,
+                border-color var(--transition-speed) ease;
+            position: relative;
+        }
+
+        .vertical-menu-card:hover {
+            background-color: var(--card-hover-bg);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+            transform: translateY(-5px);
+        }
+
+        .card-top-image {
+            width: 100%;
+            height: 260px;
+            overflow: hidden;
+            position: relative;
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+
+        .card-top-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-speed) ease;
+        }
+
+        .vertical-menu-card:hover .card-top-image img {
+            transform: scale(1.05);
+        }
+
+        .image-badge-popular {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background-color: #ffb606;
+            color: #1a1a1a;
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            z-index: 2;
+        }
+
+        .card-bottom-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .item-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 0;
+            color: var(--text-main);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .item-price {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-main);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .item-desc {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin: 0 0 16px 0;
+            flex-grow: 1;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .card-meta-details {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 14px;
+            transition: border-color var(--transition-speed) ease;
+        }
+
+        .origin-text {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .tags-holder {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .pill-tag {
+            background-color: rgba(255, 255, 255, 0.06);
+            color: var(--text-muted);
+            font-size: 0.72rem;
+            padding: 3px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        body.light-mode .pill-tag {
+            background-color: rgba(0, 0, 0, 0.03);
+        }
+
+
+        .bottom-action-section {
+            text-align: center;
+            padding: 80px 20px 60px 20px;
+            background-color: var(--bg-primary);
+            transition: background-color var(--transition-speed) ease;
+        }
+
+        .bottom-action-section .action-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin: 0 0 12px 0;
+            color: var(--text-main);
+            transition: color var(--transition-speed) ease;
+        }
+
+        .bottom-action-section .action-subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto 35px auto;
+            line-height: 1.6;
+            transition: color var(--transition-speed) ease;
+        }
+
+        .action-buttons-group {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .btn-solid-action {
+            display: inline-block;
+            text-decoration: none;
+            background-color: var(--accent-btn);
+            color: #ffffff;
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 50px;
+            border: 2px solid var(--accent-btn);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .btn-solid-action:hover {
+            background-color: var(--accent-btn-hover);
+            border-color: var(--accent-btn-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-action {
+            display: inline-block;
+            text-decoration: none;
+            background-color: transparent;
+            color: var(--btn-outline-text);
+            font-weight: 600;
+            padding: 14px 36px;
+            border-radius: 50px;
+            border: 2px solid var(--btn-outline-border);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .btn-outline-action:hover {
+            background-color: var(--btn-outline-hover-bg);
+            border-color: var(--btn-outline-hover-bg);
+            color: var(--btn-outline-hover-text);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+
+        @media (max-width: 1024px) {
+            .vertical-cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            header {
+                padding: 20px 50px;
+            }
+
+            header .right-side,
+            header nav {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 15px 25px;
+            }
+
+            header .right-side {
+                gap: 20px;
+            }
+
+            header nav {
+                display: none;
+            }
+
+            header nav.show {
+                display: flex;
+                position: absolute;
+                top: 75px;
+                right: 0;
+                left: auto;
+                width: 100vw;
+                flex-direction: column;
+                gap: 30px;
+                padding: 35px 25px 20px;
+                background: var(--bg-secondary);
+                border-top: 1px solid var(--border-color);
+            }
+
+            header .right-side > .btn-brown {
+                display: none;
+            }
+
+            header .right-side > .btn-brown.show {
+                display: inline-block;
+                position: absolute;
+                top: 365px;
+                right: 25px;
+                width: calc(100vw - 50px);
+                text-align: center;
+            }
+
+            header .menu-icon {
+                display: block;
+            }
+
+        }
+
+        @media (max-width: 680px) {
+            .vertical-cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-hero-banner .menu-title {
+                font-size: 2.5rem;
+            }
+
+            .bottom-action-section .action-title {
+                font-size: 2.2rem;
+            }
+
+            .action-buttons-group {
+                flex-direction: column;
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+
+            .btn-solid-action,
+            .btn-outline-action {
+                width: 100%;
+                box-sizing: border-box;
+                text-align: center;
+            }
+
+        }
+
+
+        nav a,
+        .navbar a {
+            transition: color 0.2s ease, opacity 0.2s ease !important;
+        }
+
+        nav a:hover,
+        .navbar a:hover {
+            color: var(--text-main) !important;
+            opacity: 0.8 !important;
+
+            transform: none !important;
+            padding-left: inherit !important;
+            padding-right: inherit !important;
+            margin-left: inherit !important;
+            margin-right: inherit !important;
+            letter-spacing: normal !important;
+        }
+
+
+    </style>
+    <style>
+        @media (max-width: 768px) {
+            .menu-container {
+                padding-inline: 20px;
+            }
+
+            .menu-hero-banner {
+                padding: 132px 20px 58px;
+            }
+
+            .category-block {
+                padding-top: 56px;
+            }
+
+            .vertical-cards-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+            .card-bottom-content {
+                padding: 18px;
+            }
+
+            .card-main-header {
+                flex-wrap: wrap;
+                gap: 6px 12px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .menu-container {
+                padding-inline: 16px;
+            }
+
+            .menu-hero-banner {
+                padding: 116px 18px 46px;
+            }
+
+            .menu-hero-banner .menu-title {
+                font-size: clamp(2rem, 9vw, 2.5rem);
+            }
+
+            .menu-hero-banner .menu-subtitle {
+                font-size: 1rem;
+            }
+
+            .category-title {
+                font-size: 1.8rem;
+            }
+
+            .vertical-cards-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 16px;
+            }
+
+            .card-top-image {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Integrated Global Site Header From index1.html -->
+    <header>
+        <div class="logo">
+            <a href="index1.html">
+                <img src="assets/images/logo.svg" alt="Roast &amp; Co. Logo">
+            </a>
+            <div class="logo-text">
+                <h2>Roast & Co.</h2>
+                <p>Specialty Coffee Roasters</p>
+            </div>
+        </div>
+        <div class="right-side">
+            <nav id="mobileNav">
+                <a href="index1.html#menu">Menu</a>
+                <a href="index1.html#ourstory">Our Story</a>
+                <a href="index1.html#process">Process</a>
+                <a href="../Naira/Locations.html">Locations</a>
+                <a href="../Mohamed/shop.html">Shop</a>
+            </nav>
+            <i class="fa-regular fa-moon" id="darkModeBtn"></i>
+            <a href="index1.html#menu" class="btn btn-brown">Order Online</a>
+            <button class="menu-icon" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="menu-page-wrapper">
+
+        <!-- Menu Page Hero Banner Section -->
+        <section class="menu-hero-banner">
+            <h1 class="menu-title">Our Menu</h1>
+            <p class="menu-subtitle">Handcrafted drinks and fresh-baked goods, made with love and the finest ingredients
+            </p>
+        </section>
+
+        <div class="menu-container">
+
+            <!-- Category: Espresso Drinks -->
+            <section class="category-block" id="espresso">
+                <div class="category-header-line">
+                    <h2 class="category-title">Espresso Drinks</h2>
+                    <p class="category-subtitle">Crafted with our signature house blend</p>
+                </div>
+
+                <div class="vertical-cards-grid">
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500&h=500&fit=crop"
+                                alt="Espresso">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Espresso</h3>
+                                <span class="item-price">$3.50</span>
+                            </div>
+                            <p class="item-desc">Rich, bold, and perfectly extracted shot</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=500&fit=crop"
+                                alt="Cortado">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Cortado</h3>
+                                <span class="item-price">$4.50</span>
+                            </div>
+                            <p class="item-desc">Equal parts espresso and steamed milk</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="image-badge-popular">Popular</div>
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&h=500&fit=crop"
+                                alt="Cappuccino">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Cappuccino</h3>
+                                <span class="item-price">$5.00</span>
+                            </div>
+                            <p class="item-desc">Velvety foam with a rich double shot</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?w=500&h=500&fit=crop"
+                                alt="Flat White">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Flat White</h3>
+                                <span class="item-price">$5.50</span>
+                            </div>
+                            <p class="item-desc">Silky microfoam with ristretto shots</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=400&h=400&fit=crop"
+                                alt="Latte">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Latte</h3>
+                                <span class="item-price">$5.50</span>
+                            </div>
+                            <p class="item-desc">Smooth espresso with steamed milk</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&h=400&fit=crop"
+                                alt="Mocha">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Mocha</h3>
+                                <span class="item-price">$6.00</span>
+                            </div>
+                            <p class="item-desc">Rich chocolate meets espresso</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category: Pour Overs -->
+            <section class="category-block" id="pourovers">
+                <div class="category-header-line">
+                    <h2 class="category-title">Pour Overs</h2>
+                    <p class="category-subtitle">Single-origin beans, brewed to order</p>
+                </div>
+
+                <div class="vertical-cards-grid">
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&h=500&fit=crop"
+                                alt="Ethiopian Yirgacheffe">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Ethiopian Yirgacheffe</h3>
+                                <span class="item-price">$6.00</span>
+                            </div>
+                            <p class="item-desc">Floral, citrus, and tea-like notes</p>
+                            <div class="card-meta-details">
+                                <span class="origin-text">Origin: Ethiopia</span>
+                                <div class="tags-holder">
+                                    <span class="pill-tag">Bergamot</span>
+                                    <span class="pill-tag">Jasmine</span>
+                                    <span class="pill-tag">Lemon</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="image-badge-popular">Popular</div>
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=500&fit=crop"
+                                alt="Colombian Huila">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Colombian Huila</h3>
+                                <span class="item-price">$5.50</span>
+                            </div>
+                            <p class="item-desc">Caramel, red apple, and milk chocolate</p>
+                            <div class="card-meta-details">
+                                <span class="origin-text">Origin: Colombia</span>
+                                <div class="tags-holder">
+                                    <span class="pill-tag">Caramel</span>
+                                    <span class="pill-tag">Apple</span>
+                                    <span class="pill-tag">Chocolate</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=500&h=500&fit=crop"
+                                alt="Guatemalan Antigua">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Guatemalan Antigua</h3>
+                                <span class="item-price">$5.50</span>
+                            </div>
+                            <p class="item-desc">Smoky, cocoa, and spice</p>
+                            <div class="card-meta-details">
+                                <span class="origin-text">Origin: Guatemala</span>
+                                <div class="tags-holder">
+                                    <span class="pill-tag">Cocoa</span>
+                                    <span class="pill-tag">Smoke</span>
+                                    <span class="pill-tag">Spice</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category: Cold Drinks -->
+            <section class="category-block" id="colddrinks">
+                <div class="category-header-line">
+                    <h2 class="category-title">Cold Drinks</h2>
+                    <p class="category-subtitle">Refreshing and smooth profiles</p>
+                </div>
+
+                <div class="vertical-cards-grid">
+                    <div class="vertical-menu-card">
+                        <div class="image-badge-popular">Popular</div>
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=500&h=500&fit=crop"
+                                alt="Cold Brew">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Cold Brew</h3>
+                                <span class="item-price">$5.00</span>
+                            </div>
+                            <p class="item-desc">18-hour steeped perfection</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=500&fit=crop"
+                                alt="Iced Latte">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Iced Latte</h3>
+                                <span class="item-price">$5.50</span>
+                            </div>
+                            <p class="item-desc">Espresso over ice with cold milk</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=500&h=500&fit=crop"
+                                alt="Nitro Cold Brew">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Nitro Cold Brew</h3>
+                                <span class="item-price">$6.00</span>
+                            </div>
+                            <p class="item-desc">Creamy, cascading, on tap</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Category: Pastries -->
+            <section class="category-block" id="pastries">
+                <div class="category-header-line">
+                    <h2 class="category-title">Pastries</h2>
+                    <p class="category-subtitle">Baked fresh daily</p>
+                </div>
+
+                <div class="vertical-cards-grid">
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&h=500&fit=crop"
+                                alt="Butter Croissant">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Butter Croissant</h3>
+                                <span class="item-price">$4.00</span>
+                            </div>
+                            <p class="item-desc">Flaky, buttery, and golden</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="image-badge-popular">Popular</div>
+                        <div class="card-top-image">
+                            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&h=400&fit=crop"
+                                alt="Almond Croissant">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Almond Croissant</h3>
+                                <span class="item-price">$4.50</span>
+                            </div>
+                            <p class="item-desc">Filled with almond cream</p>
+                        </div>
+                    </div>
+                    <div class="vertical-menu-card">
+                        <div class="card-top-image">
+                            <img src="data:image/webp;base64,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"
+                                alt="Banana Bread">
+                        </div>
+                        <div class="card-bottom-content">
+                            <div class="card-main-header">
+                                <h3 class="item-name">Banana Bread</h3>
+                                <span class="item-price">$3.50</span>
+                            </div>
+                            <p class="item-desc">Moist with walnuts</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Pre-Footer Action Block -->
+        <div class="bottom-action-section">
+            <h2 class="action-title">Ready to Order?</h2>
+            <p class="action-subtitle">Skip the line and order ahead for pickup, or get your favorites delivered.</p>
+            <div class="action-buttons-group">
+                <a href="index1.html#menu" class="btn-solid-action">Order Online</a>
+                <a href="../Naira/Locations.html" class="btn-outline-action">Find a Location</a>
+            </div>
+        </div>
+
+        <!-- Fixed & Stylized Site Footer -->
+        <footer class="footer_container">
+            <div class="footer_parent">
+
+                <div class="footer_about">
+                    <div class="footer_brand">
+                        <div class="logo_circle">
+
+                            <img src="assets/images/logo.svg" alt="Roast &amp; Co. Logo"
+                                class="logo_img">
+                        </div>
+                        <h3 class="footer_h3">Roast &amp; Co.</h3>
+                    </div>
+                    <p class="footer_P">
+                        Artisan coffee roasters dedicated to sourcing, roasting, and serving
+                        the finest specialty coffees from around the world.
+                    </p>
+                    <div class="social_icons">
+                        <a href="#" class="ficon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="ficon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="ficon"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="items">
+                    <h4 class="items_header">Menu</h4>
+                    <ul class="footer_ul">
+                        <li><a href="menu.html#espresso">Espresso Drinks</a></li>
+                        <li><a href="menu.html#pourovers">Pour Overs</a></li>
+                        <li><a href="menu.html#colddrinks">Cold Drinks</a></li>
+                        <li><a href="menu.html#pastries">Pastries</a></li>
+                    </ul>
+                </div>
+
+                <div class="items">
+                    <h4 class="items_header">Shop</h4>
+                    <ul class="footer_ul">
+                        <li><a href="../Mohamed/shop.html#coffee-Beans">Coffee
+                                Beans</a></li>
+                        <li><a href="../Mohamed/shop.html#coffee-Sub">Subscriptions</a></li>
+                        <li><a href="../Mohamed/shop.html">Merchandise</a></li>
+                        <li><a href="../Mohamed/shop.html#gift-cards">Gift
+                                Cards</a></li>
+                    </ul>
+                </div>
+
+                <div class="items">
+                    <h4 class="items_header">Company</h4>
+                    <ul class="footer_ul">
+                        <li><a href="../main/index1.html#ourstory">Our Story</a></li>
+                        <li><a href="../Naira/Locations.html">Locations</a></li>
+                        <li><a href="../main/index1.html">Careers</a></li>
+                        <li><a href="../Naira/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="line1"></div>
+
+            <div class="parent2">
+                <div class="footer2">
+                    <h3>HOURS</h3>
+                    <p>Mon-Fri: 7am - 7pm</p>
+                    <p>Sat-Sun: 8am - 6pm</p>
+                </div>
+                <div class="footer2">
+                    <h3>Contact</h3>
+                    <p>hello@roastandco.com</p>
+                    <p>(555) 234-5678</p>
+                </div>
+                <div class="footer2">
+                    <h3>Flagship Location</h3>
+                    <p>123 Roastery Lane</p>
+                    <p>Portland, OR 97201</p>
+                </div>
+            </div>
+
+            <div class="line1"></div>
+
+            <div class="parent3">
+                <div class="footer3">
+                    <p>© 2026 Roast &amp; Co. All rights reserved.</p>
+                </div>
+                <div class="footer3">
+                    <ul class="footer_ul_2">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Termes of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+
+
+    </div>
+
+    <script>
+        function checkScroll() {
+            var navbar = document.querySelector('header');
+            navbar.classList.toggle('scrolled', window.scrollY > 24);
+        }
+
+        window.addEventListener('scroll', checkScroll);
+
+        document.addEventListener('DOMContentLoaded', checkScroll);
+        const darkModeBtn = document.getElementById('darkModeBtn');
+        const body = document.body;
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        const orderBtn = document.querySelector('.right-side > .btn-brown');
+
+        const positionOrderButton = () => {
+            if (orderBtn.classList.contains('show') && window.matchMedia('(max-width: 768px)').matches) {
+                orderBtn.style.top = `${mobileNav.offsetTop + mobileNav.offsetHeight + 12}px`;
+            }
+        };
+
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobileNav.classList.toggle('show');
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            orderBtn.classList.toggle('show', isOpen);
+            requestAnimationFrame(positionOrderButton);
+        });
+
+        window.addEventListener('resize', positionOrderButton);
+
+        if (localStorage.getItem('theme') === 'light') {
+            body.classList.add('light-mode');
+        }
+
+        const syncThemeIcon = () => {
+            const isLight = body.classList.contains('light-mode');
+            darkModeBtn.classList.toggle('fa-moon', isLight);
+            darkModeBtn.classList.toggle('fa-sun', !isLight);
+            darkModeBtn.classList.toggle('fa-regular', isLight);
+            darkModeBtn.classList.toggle('fa-solid', !isLight);
+            darkModeBtn.setAttribute('role', 'button');
+            darkModeBtn.setAttribute('tabindex', '0');
+            darkModeBtn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+        };
+
+        const toggleTheme = () => {
+            body.classList.toggle('light-mode');
+            localStorage.setItem('theme', body.classList.contains('light-mode') ? 'light' : 'dark');
+            syncThemeIcon();
+        };
+
+        syncThemeIcon();
+        darkModeBtn.addEventListener('click', toggleTheme);
+        darkModeBtn.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleTheme();
+            }
+        });
+    </script>
+</body>
+
+</html>

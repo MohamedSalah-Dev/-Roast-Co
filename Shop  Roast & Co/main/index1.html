@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roast &amp; Co. | Home</title>
+    <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="../Nav-foot/style.css">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- section join the club style -->
+
+    <style>
+        .newsletter-section {
+            background-color: #faf5ef;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .newsletter-container {
+            max-width: 480px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .newsletter-icon-circle {
+            width: 64px;
+            height: 64px;
+            background-color: #f1e6da;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px auto;
+        }
+
+        .newsletter-icon-circle i {
+            font-size: 24px;
+            color: #8c6252;
+        }
+
+        .newsletter-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 700;
+            color: #121829;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .newsletter-description {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            color: #555c68;
+            margin-bottom: 28px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .newsletter-input {
+            width: 100%;
+            height: 52px;
+            padding: 0 20px;
+            border: 1px solid #e2d7cc;
+            border-radius: 30px;
+            background-color: #ffffff;
+            font-family: 'Roboto', sans-serif;
+            font-size: 15px;
+            color: #333333;
+            outline: none;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            box-sizing: border-box;
+        }
+
+        .newsletter-input::placeholder {
+            color: #8c93a0;
+        }
+
+        .newsletter-input:focus {
+            border-color: #8c6252;
+            box-shadow: 0 0 0 3px rgba(140, 98, 82, 0.15);
+        }
+
+        .newsletter-btn {
+            width: 100%;
+            height: 52px;
+            background-color: #835e53;
+            color: #ffffff;
+            border: none;
+            border-radius: 30px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        body.dark-mode .testimonials-section,
+        body.dark-mode .newsletter-section {
+            background-color: #211b18;
+        }
+
+        body.dark-mode .testimonial-card {
+            background-color: #29221e;
+        }
+
+        body.dark-mode .testimonials-title,
+        body.dark-mode .newsletter-title,
+        body.dark-mode .author-info h4 {
+            color: #ffffff;
+        }
+
+        body.dark-mode .testimonials-subtitle,
+        body.dark-mode .testimonial-quote,
+        body.dark-mode .newsletter-description,
+        body.dark-mode .newsletter-subtext,
+        body.dark-mode .author-info p {
+            color: #c8b9af;
+        }
+
+        body.dark-mode .newsletter-input {
+            background-color: #29221e;
+            border-color: #514239;
+            color: #ffffff;
+        }
+
+        body.dark-mode .newsletter-input::placeholder {
+            color: #95877e;
+        }
+
+        body.dark-mode .author-avatar,
+        body.dark-mode .newsletter-icon-circle {
+            background-color: #3a2e27;
+            color: #d0a58d;
+        }
+
+        .newsletter-btn:hover {
+            background-color: #6e4d43;
+        }
+
+        .newsletter-btn:active {
+            transform: scale(0.99);
+        }
+
+        .newsletter-subtext {
+            font-family: 'Roboto', sans-serif;
+            font-size: 13px;
+            color: #727a87;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 480px) {
+            .newsletter-section {
+                padding: 40px 16px;
+            }
+
+            .newsletter-title {
+                font-size: 30px;
+            }
+
+            .newsletter-description {
+                font-size: 14px;
+            }
+        }
+    </style>
+    <!-- ________________________________section What People Are Saying style______________________________ -->
+    <style>
+        .testimonials-section {
+            background-color: #ffffff;
+            padding: 80px 20px;
+        }
+
+        .testimonials-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonials-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .testimonials-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 700;
+            color: #121829;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .testimonials-subtitle {
+            font-family: 'Roboto', sans-serif;
+            font-size: 18px;
+            color: #68707d;
+            margin: 0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .testimonial-card {
+            background-color: #faf5ef;
+            border-radius: 16px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: left;
+        }
+
+        .testimonial-stars {
+            color: #f5a623;
+            font-size: 15px;
+            display: flex;
+            gap: 4px;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-quote {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333a48;
+            margin-bottom: 28px;
+            flex-grow: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            background-color: #ebdcd0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #8c6252;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            font-weight: 700;
+            color: #121829;
+            margin: 0 0 4px 0;
+        }
+
+        .author-info p {
+            font-family: 'Roboto', sans-serif;
+            font-size: 14px;
+            color: #68707d;
+            margin: 0;
+        }
+
+        @media (max-width: 992px) {
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .testimonials-section {
+                padding: 50px 16px;
+            }
+
+            .testimonials-title {
+                font-size: 32px;
+            }
+
+            .testimonials-subtitle {
+                font-size: 16px;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--header-->
+    <header>
+        <div class="logo">
+            <a href="index1.html">
+                <img src="assets/images/logo.svg" alt="Roast &amp; Co. Logo">
+            </a>
+
+            <div class="logo-text">
+                <h2>Roast & Co.</h2>
+                <p>Specialty Coffee Roasters</p>
+            </div>
+        </div>
+        <div class="right-side">
+            <nav id="mobileNav">
+                <a href="#menu">Menu</a>
+                <a href="#ourstory">Our Story</a>
+                <a href="#process">Process</a>
+                <a href="../Naira/Locations.html">Locations</a>
+                <a href="../Mohamed/shop.html">shop</a>
+            </nav>
+            <i class="fa-regular fa-moon" id="darkModeBtn"></i>
+            <a href="../Mohamed/shop.html" class="btn btn-brown ">Order Online</a>
+
+            <button class="menu-icon" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <!-- section1-->
+    <section class="page1" id="home">
+
+        <div class="left">
+            <p class="font brown-color">Specialty Coffee Roasters</p>
+            <h1>
+                Crafted with <br>
+                <span class="brown-color">Passion & Precision</span>
+            </h1>
+            <p>
+                From bean to cup, we obsess over every detail. Experience <br>
+                specialty coffee the way it was meant to be — fresh-roasted,<br>
+                expertly brewed, and served with care.
+            </p>
+            <div class="buttons">
+                <a href="#menu" class="btn btn-brown">
+                    View Our Menu
+                </a>
+                <a href="../Mohamed/shop.html" class="btn order-btn brown-color">
+                    Order Online
+                </a>
+            </div>
+        </div>
+        <div class="right">
+            <img src="assets/images/page1.jpg">
+        </div>
+        <a href="#menu" class="scroll-down">
+            <span>SCROLL</span>
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+    </section>
+    <!-- MENU -->
+    <section id="menu">
+        <div class="menu-headline-box">
+            <h1 class="menu-section-title">Our Menu</h1>
+            <p class="menu-section-desc">Handcrafted drinks and fresh-baked goods, made with love and the finest
+                ingredients</p>
+        </div>
+
+        <div class="category-section-wrapper">
+            <h2 class="category-block-title">Espresso Drinks</h2>
+            <p class="category-block-subtitle">Crafted with our signature house blend</p>
+
+            <div class="cards-grid-layout">
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=500&h=500&fit=crop"
+                            alt="Espresso">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Espresso</h3>
+                            <span class="coffee-price-tag">$3.50</span>
+                        </div>
+                        <p class="coffee-description-text">Rich, bold, and perfectly extracted shot</p>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=500&fit=crop"
+                            alt="Cortado">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Cortado</h3>
+                            <span class="coffee-price-tag">$4.50</span>
+                        </div>
+                        <p class="coffee-description-text">Equal parts espresso and steamed milk</p>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&h=500&fit=crop"
+                            alt="Cappuccino">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Cappuccino</h3>
+                            <span class="coffee-price-tag">$5.00</span>
+                        </div>
+                        <p class="coffee-description-text">Velvety foam with a rich double shot</p>
+                        <div class="tag-pills-row">
+                            <span class="badge-popular-tag">Popular</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="category-section-wrapper">
+            <h2 class="category-block-title">Pour Overs</h2>
+            <p class="category-block-subtitle">Single-origin beans, brewed to order</p>
+
+            <div class="cards-grid-layout">
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&h=500&fit=crop"
+                            alt="Ethiopian Yirgacheffe">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Ethiopian Yirgacheffe</h3>
+                            <span class="coffee-price-tag">$6.00</span>
+                        </div>
+                        <p class="coffee-description-text">Floral, citrus, and tea-like notes</p>
+                        <div class="tag-pills-row">
+                            <span class="custom-meta-tag">Origin: Ethiopia</span>
+                            <span class="custom-meta-tag">Bergamot</span>
+                            <span class="custom-meta-tag">Jasmine</span>
+                            <span class="custom-meta-tag">Lemon</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&h=500&fit=crop"
+                            alt="Colombian Huila">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Colombian Huila</h3>
+                            <span class="coffee-price-tag">$5.50</span>
+                        </div>
+                        <p class="coffee-description-text">Caramel, red apple, and milk chocolate</p>
+                        <div class="tag-pills-row">
+                            <span class="badge-popular-tag">Popular</span>
+                            <span class="custom-meta-tag">Origin: Colombia</span>
+                            <span class="custom-meta-tag">Caramel</span>
+                            <span class="custom-meta-tag">Apple</span>
+                            <span class="custom-meta-tag">Chocolate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=500&h=500&fit=crop"
+                            alt="Guatemalan Antigua">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Guatemalan Antigua</h3>
+                            <span class="coffee-price-tag">$5.50</span>
+                        </div>
+                        <p class="coffee-description-text">Smoky, cocoa, and spice</p>
+                        <div class="tag-pills-row">
+                            <span class="custom-meta-tag">Origin: Guatemala</span>
+                            <span class="custom-meta-tag">Cocoa</span>
+                            <span class="custom-meta-tag">Smoke</span>
+                            <span class="custom-meta-tag">Spice</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-section-wrapper">
+            <h2 class="category-block-title">Cold Drinks</h2>
+            <p class="category-block-subtitle">Refreshing and smooth profiles</p>
+
+            <div class="cards-grid-layout">
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=500&h=500&fit=crop"
+                            alt="Cold Brew">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Cold Brew</h3>
+                            <span class="coffee-price-tag">$5.00</span>
+                        </div>
+                        <p class="coffee-description-text">18-hour steeped perfection</p>
+                        <div class="tag-pills-row">
+                            <span class="badge-popular-tag">Popular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=500&fit=crop"
+                            alt="Iced Latte">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Iced Latte</h3>
+                            <span class="coffee-price-tag">$5.50</span>
+                        </div>
+                        <p class="coffee-description-text">Espresso over ice with cold milk</p>
+                    </div>
+                </div>
+
+                <div class="premium-menu-card">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=500&h=500&fit=crop"
+                            alt="Nitro Cold Brew">
+                    </div>
+                    <div class="card-text-container">
+                        <div class="card-flex-header">
+                            <h3 class="coffee-title-name">Nitro Cold Brew</h3>
+                            <span class="coffee-price-tag">$6.00</span>
+                        </div>
+                        <p class="coffee-description-text">Creamy, cascading, on tap</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="center-action-block">
+            <a href="menu.html" class="btn-view-full-menu">View Full Menu</a>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- Section: Our Story -->
+    <section class="page3" id="ourstory">
+        <div class="story-leftside">
+            <img src="assets/images/photo3.jpg" alt="Roast & Co. Location">
+
+            <div class="stats-box">
+                <div class="stat-item">
+                    <h2 class="brown-color">15+</h2>
+                    <p class="black-color">Years Roasting</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 class="brown-color">12</h2>
+                    <p class="black-color">Origin Countries</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 class="brown-color">3</h2>
+                    <p class="black-color">Portland Locations</p>
+                </div>
+
+                <div class="stat-item">
+                    <h2 class="brown-color">50k+</h2>
+                    <p class="black-color">Happy Customers</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="story-rightside">
+            <p class="brown-color section-tag">Est. 2009</p>
+            <h2>From Portland, With Love</h2>
+
+            <p class="black-color">
+                What started as a small cart at the Saturday Market has grown into three beloved locations across
+                Portland. But our mission remains the same: to source exceptional coffees, roast them with care, and
+                share them with our community.
+            </p>
+
+            <p class="black-color">
+                Every bag we roast tells a story — of the farmers who grew it, the land that nurtured it, and the hands
+                that brought it to your cup. We believe coffee should be more than just caffeine; it should be an
+                experience.
+            </p>
+
+            <a href="#" class="btn btn-brown">
+                Learn More About Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Section: Process -->
+    <section class="process_container" id="process">
+        <div class="process_header">
+            <h1>From Origin to Cup</h1>
+            <p>Our commitment to quality at every step</p>
+        </div>
+
+        <div class="process_wrapper">
+            <!-- Central Line -->
+            <div class="timeline_line"></div>
+
+            <!-- Step 1 -->
+            <div class="process_step step_left">
+                <div class="step_circle"></div>
+                <div class="step_content">
+                    <div class="step_head">
+                        <span>Step 1</span>
+                        <img src="images/sourcing.svg" alt="Coffee sourcing around the world">
+                    </div>
+                    <h2 class="step_h">Sourcing</h2>
+                    <p class="step_p">
+                        We partner directly with farmers across the coffee belt, ensuring fair prices and sustainable
+                        practices.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="process_step step_right">
+                <div class="step_circle"></div>
+                <div class="step_content">
+                    <div class="step_head">
+                        <img src="images/roasting.svg" alt="Coffee bean roasting flame">
+                        <span>Step 2</span>
+                    </div>
+                    <h2 class="step_h">Roasting</h2>
+                    <p class="step_p">
+                        Small-batch roasting in our Portland facility, where we develop each bean to its full potential.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="process_step step_left">
+                <div class="step_circle"></div>
+                <div class="step_content">
+                    <div class="step_head">
+                        <span>Step 3</span>
+                        <img src="images/cupping.svg" alt="Coffee cupping flask">
+                    </div>
+                    <h2 class="step_h">Cupping</h2>
+                    <p class="step_p">
+                        Rigorous quality control through daily cupping sessions to ensure consistency and excellence.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="process_step step_right">
+                <div class="step_circle"></div>
+                <div class="step_content">
+                    <div class="step_head">
+                        <img src="images/serving.svg" alt="Coffee served with care">
+                        <span>Step 4</span>
+                    </div>
+                    <h2 class="step_h">Serving</h2>
+                    <p class="step_p">
+                        From our hands to yours, every cup is crafted with care by our trained baristas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- _____________________________Take It Home section________________________________________ -->
+    <!-- Hero Section  -->
+    <div class="hero_color">
+        <section class="Coffee-shop" id="Coffee-shop">
+            <div class="container text-center">
+                <h1 class="head-title display-5 fw-bold text-white" style="font-family: 'Playfair Display', serif;">
+                    Take It Home
+                </h1>
+                <p class="fs-5" style="color: #eaddd3">
+                    Fresh-roasted beans delivered to your door
+                </p>
+            </div>
+        </section>
+
+        <!-- Coffee Beans Section -->
+        <section class="coffee-Beans container" id="coffee-Beans">
+
+
+            <div class="cards-container">
+                <div class="card popular-card">
+                    <span class="badge-popular">Bestseller</span>
+                    <div class="img-wrapper">
+                        <img src="../Mohamed/img/photo-1559056199-641a0ac8b55e.jpg" class="card-img-top"
+                            alt="House Blend Coffee" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">House Blend</h5>
+                        <p class="card-text">
+                            Our signature blend with notes of chocolate, caramel, and
+                            toasted nuts
+                        </p>
+                        <div class="card-footer-custom">
+                            <span class="price fw-bold">$18.00 <span>/ 12oz
+                                    bag</span></span>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img src="../Mohamed/img/photo-1587734195503-904fca47e0e9.jpg" class="card-img-top"
+                            alt="Single Origin Ethiopia" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Single Origin - Ethiopia</h5>
+                        <p class="card-text">
+                            Light roast with bright citrus and floral notes
+                        </p>
+                        <div class="card-footer-custom">
+                            <span class="price fw-bold">$22.00 <span>/ 12oz
+                                    bag</span></span>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="card">
+                    <div class="img-wrapper">
+                        <img src="../Mohamed/img/photo-1514432324607-a09d9b4aefdd.jpg" class="card-img-top"
+                            alt="Decaf Blend" />
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Decaf Blend</h5>
+                        <p class="card-text">
+                            All the flavor, none of the buzz
+                        </p>
+                        <div class="card-footer-custom">
+                            <span class="price fw-bold">$19.00 <span>/ 12oz
+                                    bag</span></span>
+                            <button class="btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- bttttn -->
+            <div class="shop-btn">
+                <a href="../Mohamed/shop.html" class="shop-all-btn">
+                    Shop All Coffee
+                    <span>→</span>
+                </a>
+            </div>
+    </div>
+    <!-- ____________________________________________________________ -->
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-icon-circle">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <h2 class="newsletter-title">Join the Club</h2>
+            <p class="newsletter-description">
+                Get exclusive offers, brewing tips, and first access to new roasts. Plus, 10% off your first order.
+            </p>
+
+            <form class="newsletter-form" action="#" method="post" novalidate>
+                <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                <button type="submit" class="newsletter-btn" >Subscribe</button>
+
+            </form>
+
+            <p class="newsletter-subtext">
+                Join 5,000+ coffee lovers. Unsubscribe anytime.
+            </p>
+        </div>
+    </section>
+    <!-- ____________________________________________________________ -->
+    <section class="testimonials-section">
+        <div class="testimonials-container">
+
+            <div class="testimonials-header">
+                <h2 class="testimonials-title">What People Are Saying</h2>
+                <p class="testimonials-subtitle">Join thousands of happy coffee lovers</p>
+            </div>
+
+            <div class="testimonials-grid">
+
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">"The best coffee I've ever had. Their Ethiopian pour-over is
+                            transcendent."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Coffee Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">"Finally, a coffee shop that takes their craft seriously. Worth
+                            every penny."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <h4>Sarah Williams</h4>
+                            <p>Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-quote">"I've been a subscriber for 2 years. The beans arrive fresh, and
+                            the variety keeps me excited."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">D</div>
+                        <div class="author-info">
+                            <h4>David Park</h4>
+                            <p>Home Barista</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- _________________________________________________________ -->
+    <footer class="footer_container">
+        <div class="footer_parent">
+
+            <div class="footer_about">
+                <div class="footer_brand">
+                    <div class="logo_circle">
+
+                        <img src="assets/images/logo.svg" alt="Roast &amp; Co. Logo"
+                            class="logo_img">
+                    </div>
+                    <h3 class="footer_h3">Roast &amp; Co.</h3>
+                </div>
+                <p class="footer_P">
+                    Artisan coffee roasters dedicated to sourcing, roasting, and serving
+                    the finest specialty coffees from around the world.
+                </p>
+                <div class="social_icons">
+                    <a href="#" class="ficon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="ficon"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="ficon"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="items">
+                <h4 class="items_header">Menu</h4>
+                <ul class="footer_ul">
+                    <li><a href="menu.html#espresso">Espresso Drinks</a></li>
+                    <li><a href="menu.html#pourovers">Pour Overs</a></li>
+                    <li><a href="menu.html#colddrinks">Cold Drinks</a></li>
+                    <li><a href="menu.html#pastries">Pastries</a></li>
+                </ul>
+            </div>
+
+            <div class="items">
+                <h4 class="items_header">Shop</h4>
+                <ul class="footer_ul">
+                    <li><a href="../Mohamed/shop.html#coffee-Beans">Coffee
+                            Beans</a></li>
+                    <li><a href="../Mohamed/shop.html#coffee-Sub">Subscriptions</a></li>
+                    <li><a href="../Mohamed/shop.html">Merchandise</a></li>
+                    <li><a href="../Mohamed/shop.html#gift-cards">Gift
+                            Cards</a></li>
+                </ul>
+            </div>
+
+            <div class="items">
+                <h4 class="items_header">Company</h4>
+                <ul class="footer_ul">
+                    <li><a href="../main/index1.html#ourstory">Our Story</a></li>
+                    <li><a href="../Naira/Locations.html">Locations</a></li>
+                    <li><a href="../main/index1.html">Careers</a></li>
+                    <li><a href="../Naira/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="line1"></div>
+
+        <div class="parent2">
+            <div class="footer2">
+                <h3>HOURS</h3>
+                <p>Mon-Fri: 7am - 7pm</p>
+                <p>Sat-Sun: 8am - 6pm</p>
+            </div>
+            <div class="footer2">
+                <h3>Contact</h3>
+                <p>hello@roastandco.com</p>
+                <p>(555) 234-5678</p>
+            </div>
+            <div class="footer2">
+                <h3>Flagship Location</h3>
+                <p>123 Roastery Lane</p>
+                <p>Portland, OR 97201</p>
+            </div>
+        </div>
+
+        <div class="line1"></div>
+
+        <div class="parent3">
+            <div class="footer3">
+                <p>© 2026 Roast &amp; Co. All rights reserved.</p>
+            </div>
+            <div class="footer3">
+                <ul class="footer_ul_2">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Termes of Service</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script1.js"></script>
+</body>
+
+</html>

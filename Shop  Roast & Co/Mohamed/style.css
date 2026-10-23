@@ -1,0 +1,887 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body p {
+  font-weight: 300;
+}
+
+
+
+/* HEADER*/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+     z-index: 1000;
+     background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 130px;
+}
+.logo{
+  color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+   border-radius: 50%;
+   width: 50px;
+   height: 50px;
+}
+.logo-text h2{
+    margin: 0;
+    font-size: 22px;
+    margin-bottom: 2px;
+}
+.logo-text p{
+     margin: 0;
+    margin-top: 2px;
+    font-size: 12px;
+    color: white;
+}
+
+.right-side{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    
+}
+nav{
+    display: flex;
+    gap: 35px;
+}
+   
+nav a{
+    text-decoration: none;
+    color:white;
+    font-size: 15px;
+}
+nav a:hover{
+    color: #977669;
+}
+
+.menu-icon {
+    display: none;
+}
+.brown-color {
+    color: #977669 !important;
+}
+
+.black-color {
+    color: #4b5563;
+}
+
+.btn-brown {
+    text-decoration: none;
+    background-color: #977669;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-brown:hover {
+    background-color: #846358;
+    color: white;
+}
+@media (max-width: 992px) {
+    header {
+        padding: 20px 50px;
+    }
+    .right-side {
+        gap: 20px;
+    }
+    nav {
+        gap: 20px;
+    }
+    
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 25px;
+    }
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+    .logo-text h2 {
+        font-size: 19px;
+    }
+    .logo-text p {
+        font-size: 10px;
+    }
+    nav,
+    .right-side > .btn-brown {
+        display: none;
+    }
+      
+    nav.show { 
+        display: flex;
+          flex-direction: column;
+        gap: 30px;
+         position: absolute;
+    top: 75px;
+    right: 0;
+
+    width: 100vw;
+    padding: 35px 25px 20px;
+
+    background-color: #FDF8F6;
+    } 
+    
+    .right-side > .btn-brown.show { 
+        display: inline-block;
+         position: absolute;
+    top: 365px;
+    right: 25px;
+
+    width: calc(100vw - 50px);
+    text-align: center;
+    }
+
+
+    .right-side {
+        gap: 20px;
+    }
+    .menu-icon {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        color: #374151;
+          border: none;
+          background: none;
+    }
+   
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================Hero Section (Coffee-shop)========================================== */
+.Coffee-shop {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  background-color: #6f574d;
+  min-height: 40vh;
+  padding: 190px 20px 100px;
+  margin-top: 0;
+}
+
+.Coffee-shop p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 100;
+}
+
+.Coffee-shop .head-title {
+  margin-bottom: 20px;
+}
+
+/* ==========================================Coffee Beans Section========================================== */
+.coffee-Beans {
+  min-height: 100vh;
+  background-color: white;
+  padding: 80px 20px;
+}
+
+.coffee-Beans .main-title {
+  font-family: "Playfair Display", serif;
+  margin-bottom: 32px;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cards-container .card.popular-card {
+  position: relative;
+}
+
+.coffee-Beans .badge-popular {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: auto;
+  width: fit-content;
+  display: inline-block;
+  background-color: #facc15;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 50px;
+  line-height: 1;
+  z-index: 2;
+}
+
+.cards-container .card {
+  background-color: #FDF8F6;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+  border: none;
+  border-radius: 18px;
+}
+
+.cards-container .card:hover {
+  background-color: #f2e8e5;
+}
+
+.cards-container .img-wrapper {
+  overflow: hidden;
+}
+
+.card-img-top {
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.cards-container h5 {
+  font-family: "Playfair Display", serif;
+}
+
+.cards-container p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 200;
+  font-size: 14px;
+  color: #4b5563;
+  min-height: 42px;
+}
+
+.cards-container .card-footer-custom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cards-container .card-footer-custom .price {
+  color: #111827;
+}
+
+.cards-container .card-footer-custom .price span {
+  font-family: 'DM Sans', sans-serif;
+  color: #4b5563;
+  font-weight: 200;
+  font-size: 14px;
+}
+
+.cards-container button {
+  background-color: #6f574d;
+  border-color: #6f574d;
+  border-radius: 30px;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cards-container button:hover {
+  background-color: #846358;
+  border-color: #846358;
+  color: white;
+}
+
+/*==========================================Coffee Subscriptions Section========================================== */
+.coffee-Sub {
+  padding: 90px 0;
+  min-height: 100vh;
+  background-color: #fdf8f6;
+}
+
+.sub-content {
+  margin: 0 auto;
+  padding: 0 32px;
+  max-width: 1200px;
+}
+
+.coffee-Sub .cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.coffee-Sub .cards .card-1 {
+  padding: 40px 30px;
+  border-radius: 20px;
+  color: #ffffff;
+  background-color: #846358;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: start;
+  min-height: 278px;
+  position: relative;
+}
+
+.coffee-Sub .badge-popular {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  left: auto;
+  width: fit-content;
+  background-color: #eab308;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 50px;
+  line-height: 1;
+}
+
+.coffee-Sub .cards .card-1 button {
+  width: 100%;
+  padding: 12px 24px;
+  border-radius: 50px;
+  margin-top: 24px;
+  background-color: #ffffff;
+  color: #846358;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.coffee-Sub .cards .card-1 button:hover {
+  background-color: #f3f4f6;
+}
+
+.coffee-Sub .cards .card-23 {
+  padding: 40px 30px;
+  border-radius: 20px;
+  color: #111827;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: start;
+  min-height: 278px;
+}
+
+.coffee-Sub .cards .card-23 button {
+  width: 100%;
+  padding: 12px 24px;
+  border-radius: 50px;
+  margin-top: 24px;
+  background-color: rgb(132, 99, 88);
+  color: #f2eeed;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.coffee-Sub .cards .card-23 button:hover {
+  background-color: rgb(111, 87, 77);
+}
+
+/* ==========================================Gift Cards Section========================================== */
+.gift-cards {
+  align-items: center;
+  padding: 112px 0;
+}
+
+.par {
+  padding: 0 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.sec-titl {
+  height: 100%;
+  padding: 0;
+}
+
+.hid-buy {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+}
+
+.gift-cards p {
+  padding-top: 8px;
+  color: #4b5563;
+  font-weight: 400;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.gift-cards .img {
+  width: 100%;
+  height: auto;
+}
+
+.gift-cards .img img {
+  width: 100%;
+  height: auto;
+  border-radius: 17px;
+  display: block;
+}
+
+.gift-cards .list {
+  display: flex;
+  gap: 10px;
+  padding-top: 28px;
+}
+
+.gift-cards .list button {
+  border: 1.5px solid #eaddd7;
+  background-color: white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  font-size: 15px;
+  color: black;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gift-cards .list button:hover {
+  background-color: rgb(132, 99, 88);
+  color: #FFFFFF;
+  border-color: rgb(132, 99, 88);
+}
+
+.buy-btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  margin-top: 32px;
+  background-color: rgb(132, 99, 88);
+  color: #f2eeed;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.buy-btn:hover {
+  background-color: rgb(111, 87, 77);
+}
+
+.buy-btn:active,
+.buy-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px rgb(132, 99, 88);
+}
+
+/* ========================================== media ========================================== */
+
+
+@media (max-width: 992px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  .coffee-Sub .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .par {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .coffee-Beans,
+  .coffee-Sub,
+  .gift-cards {
+    padding: 60px 15px;
+  }
+
+  .cards-container,
+  .coffee-Sub .cards,
+  .par {
+    grid-template-columns: 1fr;
+  }
+
+  .par {
+    text-align: center;
+  }
+
+  .gift-cards .list {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hid-buy {
+    font-size: 28px;
+  }
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+body.dark-mode {
+    background-color: #1e1b1a;
+    color: #f5f5f5;
+}
+
+/* Header */
+body.dark-mode header {
+    background-color: #241f1d;
+}
+
+body.dark-mode header:not(.scrolled) {
+    background-color: transparent;
+}
+
+body > main > header:not(.scrolled) {
+    background-color: transparent !important;
+}
+
+body.dark-mode .logo-text h2 {
+    color: #ffffff;
+}
+
+body.dark-mode .logo-text p {
+    color: #b8b0ad;
+}
+
+body.dark-mode nav a {
+    color: #eeeeee;
+}
+
+body.dark-mode nav a:hover {
+    color: #c9a99b;
+}
+
+body.dark-mode #darkModeBtn {
+    color: #ffffff;
+}
+
+/* Coffee Beans */
+body.dark-mode .coffee-Beans {
+    background-color: #1e1b1a;
+}
+
+body.dark-mode .coffee-Beans .main-title {
+    color: #ffffff;
+}
+
+body.dark-mode .cards-container .card {
+    background-color: #2a2523;
+    color: #ffffff;
+}
+
+body.dark-mode .cards-container .card:hover {
+    background-color: #352e2b;
+}
+
+body.dark-mode .cards-container h5 {
+    color: #ffffff;
+}
+
+body.dark-mode .cards-container p {
+    color: #c5bfbc;
+}
+
+body.dark-mode .cards-container .card-footer-custom .price {
+    color: #ffffff;
+}
+
+body.dark-mode .cards-container .card-footer-custom .price span {
+    color: #bdb5b1;
+}
+
+/* Subscriptions */
+body.dark-mode .coffee-Sub {
+    background-color: #25211f;
+}
+
+body.dark-mode .coffee-Sub h2 {
+    color: #ffffff;
+}
+
+body.dark-mode .coffee-Sub .coffe-head p {
+    color: #c5bfbc !important;
+}
+
+body.dark-mode .coffee-Sub .cards .card-23 {
+    background-color: #2a2523;
+    color: #ffffff;
+}
+
+body.dark-mode .coffee-Sub .cards .card-23 h3 {
+    color: #ffffff;
+}
+
+body.dark-mode .coffee-Sub .cards .card-23 p {
+    color: #c5bfbc !important;
+}
+
+body.dark-mode .coffee-Sub .cards .card-23 div {
+    color: #c5bfbc !important;
+}
+
+body.dark-mode .coffee-Sub .cards .card-23 .text-black {
+    color: #ffffff !important;
+}
+
+/* Gift Cards */
+body.dark-mode .gift-cards {
+    background-color: #1e1b1a;
+}
+
+body.dark-mode .hid-buy {
+    color: #ffffff;
+}
+
+body.dark-mode .gift-cards p {
+    color: #c5bfbc;
+}
+
+body.dark-mode .gift-cards .list button {
+    background-color: #2a2523;
+    color: #ffffff;
+    border-color: #514843;
+}
+
+/* Footer */
+body.dark-mode .footer_container {
+    background-color: #171514;
+    color: #ffffff;
+}
+
+body.dark-mode .footer_container h3,
+body.dark-mode .footer_container h4 {
+    color: #ffffff;
+}
+
+body.dark-mode .footer_container p,
+body.dark-mode .footer_container a {
+    color: #c5bfbc;
+}
+
+body.dark-mode .footer_container a:hover {
+    color: #ffffff;
+}
+
+/* Complete the warm dark palette across the shop page */
+body.dark-mode {
+    background-color: #181412;
+    color: #f3ebe5;
+}
+
+body.dark-mode .Coffee-shop {
+    background-color: #3a2b25;
+}
+
+body.dark-mode .coffee-Beans {
+    background-color: #181412;
+}
+
+body.dark-mode .coffee-Beans .main-title,
+body.dark-mode .coffee-Sub h2,
+body.dark-mode .gift-cards .sec-titl {
+    color: #f3ebe5;
+}
+
+body.dark-mode .cards-container .card,
+body.dark-mode .coffee-Sub .cards .card-1,
+body.dark-mode .coffee-Sub .cards .card-23 {
+    background-color: #29221e;
+    border-color: #443830;
+    color: #f3ebe5;
+}
+
+body.dark-mode .cards-container h5,
+body.dark-mode .cards-container .card-footer-custom .price,
+body.dark-mode .coffee-Sub .cards .card-23 .text-black {
+    color: #f3ebe5 !important;
+}
+
+body.dark-mode .cards-container p,
+body.dark-mode .coffee-Sub .coffe-head p,
+body.dark-mode .coffee-Sub .cards .card-1 p,
+body.dark-mode .coffee-Sub .cards .card-23 p,
+body.dark-mode .gift-cards p {
+    color: #c8b9af !important;
+}
+
+body.dark-mode .coffee-Sub {
+    background-color: #211b18;
+}
+
+body.dark-mode .gift-cards {
+    background-color: #181412;
+}
+
+body.dark-mode .gift-cards .list {
+    background-color: #211b18;
+    border-color: #443830;
+}
+
+body.dark-mode .coffee-Sub .cards button,
+body.dark-mode .gift-cards .list button {
+    color: #f3ebe5;
+    background-color: #3a2e27;
+    border-color: #5a483d;
+}
+
+body.dark-mode .footer_container {
+    background-color: #130f0d;
+}
+
+/* Responsive refinements for shop, subscriptions, and gift cards */
+@media (max-width: 992px) {
+  .Coffee-shop {
+    min-height: 0;
+    padding: 155px 24px 72px;
+  }
+
+  .sub-content {
+    padding-inline: 24px;
+  }
+
+  .coffee-Sub .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .coffee-Sub .cards > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .Coffee-shop {
+    padding: 130px 20px 60px;
+  }
+
+  .Coffee-shop h1,
+  .Coffee-shop .head-title {
+    font-size: clamp(32px, 8vw, 46px);
+    line-height: 1.12;
+  }
+
+  .coffee-Beans,
+  .coffee-Sub,
+  .gift-cards {
+    min-height: 0;
+    padding-block: 56px;
+  }
+
+  .coffee-Sub .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  .coffee-Sub .cards .card-1,
+  .coffee-Sub .cards .card-23 {
+    min-height: 0;
+    padding: 30px 24px;
+  }
+
+  .par {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .gift-cards .list {
+    flex-wrap: wrap;
+  }
+
+  .gift-cards .list button {
+    flex: 1 1 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Coffee-shop {
+    padding: 118px 16px 48px;
+  }
+
+  .Coffee-shop .fs-5 {
+    font-size: 1rem !important;
+  }
+
+  .sub-content {
+    padding-inline: 16px;
+  }
+
+  .coffee-Beans .main-title,
+  .coffee-Sub h2,
+  .gift-cards .hid-buy {
+    font-size: clamp(26px, 8vw, 32px);
+    line-height: 1.2;
+  }
+
+  .coffee-Sub .cards .card-1,
+  .coffee-Sub .cards .card-23 {
+    padding: 26px 20px;
+  }
+
+  .cards-container .card-footer-custom {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .cards-container button {
+    width: auto;
+    min-height: 42px;
+    padding: 8px 14px;
+  }
+}

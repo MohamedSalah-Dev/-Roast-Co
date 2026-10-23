@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Coffee cupping flask</title>
+  <circle cx="50" cy="50" r="50" fill="#f4ece9"/>
+  <g fill="none" stroke="#8c6a5e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 25h16M44 25v18L28 65c-4 6 0 13 7 13h30c7 0 11-7 7-13L56 43V25"/>
+    <path d="M34 58h32"/>
+  </g>
+</svg>
